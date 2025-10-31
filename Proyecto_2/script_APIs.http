@@ -1,0 +1,36 @@
+### Recuperar todas las tasks
+GET http://localhost:3001/api/tasks
+
+
+### Recuperar una tasks por ID
+GET http://localhost:3001/api/tasks/4
+
+
+### Crear una nueva tasks
+POST http://localhost:3001/api/tasks
+Content-Type: application/json
+
+{
+    "title": "tarea 10",
+    "description": "des 10",
+    "completed": false
+}
+
+
+### actualizar un restaurante por ID
+PUT http://localhost:3001/api/tasks/5
+Content-Type: application/json
+
+{
+    "title": "tarea 10",
+    "description": "des 10",
+    "completed": true
+}
+
+
+### Eliminar un restaurante por ID
+DELETE http://localhost:3001/api/tasks/5
+
+
+### Peticiones especializadas
+GET http://localhost:3001/api/tasks?author=niche
